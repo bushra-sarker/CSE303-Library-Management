@@ -1,0 +1,16 @@
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+.env.*
+
+# XAMPP / MySQL live database files
+ibdata1
+ib_logfile*
+aria_log*
+*.ibd
+*.ibdata
