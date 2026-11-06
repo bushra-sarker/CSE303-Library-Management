@@ -1,7 +1,7 @@
 # Project Overview
 ## University Library Management System
 
-**Course:** CSE303 – Database Management Systems  
+**Course:** CSE303L – Database Management Systems  
 **Institution:** Independent University, Bangladesh (IUB)  
 **Section:** 5  
 **Group:** 4  
@@ -115,10 +115,13 @@ The project is divided into six major tasks. The timeline below records the curr
 
 | Date | Milestone |
 |---|---|
+| 10 October 2026 | First Meeting to divide work among the members |
+| 16 October 2026 | Task 1 submitted in Google Doc Via Google Classroom |
 | 6 November 2026 | GitHub repository and SQL file organization established. |
-| 7 November 2026 | Initial project documentation prepared. |
-| To be updated | Task 2 implementation and integration. |
+| 7 November 2026 | Initial project overview and progress-tracking structure documented. + Task 2 implementation my part |
+| To be updated | Task 2 integration all sql quiries |
 | To be updated | Task 3 RAID 4 implementation and verification. |
+| 12 November 2026 | Task 2 & 3 submitted in Google Doc Via Google Classroom |
 | To be updated | Completion of Tasks 4–6. |
 | To be updated | Final database integration, testing, and submission. |
 
@@ -147,19 +150,12 @@ The repository is organized into the following directories:
 - `documentation/` – Project documentation and technical explanations.
 - `screenshots/` – Evidence of implementation and testing.
 
-## 11. Revision History
-
-| Date | Update |
-|---|---|
-| 7 November 2026 | Initial project overview and progress-tracking structure documented. |
-| To be updated | Subsequent documentation and project progress revisions. |
-
-## 12. Expected Outcome
+## 11. Expected Outcome
 
 The expected outcome is a functional relational database representing the core operations of a university library.
 
 Through this project, the group aims to demonstrate practical understanding of relational database design, SQL implementation, integrity constraints, triggers, collaborative development, and RAID 4 data recovery concepts.
 
-## 13. Conclusion
+## 12. Conclusion
 
 The University Library Management System provides a practical application of database management principles in an academic environment. By combining relational modelling, SQL operations, automated database rules, and storage-recovery concepts, the project demonstrates how structured database systems can support organized and reliable information management.
