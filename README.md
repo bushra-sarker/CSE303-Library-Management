@@ -37,12 +37,7 @@ The project includes:
 - Git and GitHub
 
 ## Repository Structure
-- `database/schema/` – SQL table definitions
-- `database/queries/` – SQL queries
-- `database/triggers/` – SQL triggers
-- `database/backups/` – Database export files
-- `documentation/` – Project documentation
-- `screenshots/` – Evidence of implementation
+- to be updated at the end.
 
 ## How to Run the Database
 
@@ -57,7 +52,7 @@ The project includes:
 
 ## Documentation
 Detailed database design, implementation,
-and RAID 4 explanations are available in the `documentation/` folder.
+and RAID 4 explanations, etc are available in the `documentation/` folder.
 
 ## Version Control
 Git and GitHub are used for collaborative development,
