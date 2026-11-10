@@ -119,8 +119,8 @@ The project is divided into six major tasks. The timeline below records the curr
 | 16 October 2026 | Task 1 submitted in Google Doc Via Google Classroom |
 | 6 November 2026 | GitHub repository and SQL file organization established. |
 | 7 November 2026 | Initial project overview and progress-tracking structure documented. + Task 2 implementation my part |
-| To be updated | Task 2 integration all sql quiries |
-| To be updated | Task 3 RAID 4 implementation and verification. |
+| 8 November 2026 | Task 2 integration all sql quiries |
+| 10 November 2026 | Task 3 RAID 4 implementation and verification. |
 | 12 November 2026 | Task 2 & 3 submitted in Google Doc Via Google Classroom |
 | To be updated | Completion of Tasks 4–6. |
 | To be updated | Final database integration, testing, and submission. |
