@@ -98,9 +98,9 @@ The project is divided into six major tasks. The timeline below records the curr
 
 | Task | Description | Current Status |
 |---|---|---|
-| Task 1 | Entity identification and database design | Update status |
-| Task 2 | Table creation, SQL queries, and database triggers | In Progress |
-| Task 3 | RAID 4 structure, parity calculation, and recovery | In Progress |
+| Task 1 | Entity identification and database design | completed |
+| Task 2 | Table creation, SQL queries, and database triggers | completed |
+| Task 3 | RAID 4 structure, parity calculation, and recovery | completed |
 | Task 4 | To be updated | Not Started |
 | Task 5 | To be updated | Not Started |
 | Task 6 | To be updated | Not Started |
