@@ -101,9 +101,9 @@ The project is divided into six major tasks. The timeline below records the curr
 | Task 1 | Entity identification and database design | completed |
 | Task 2 | Table creation, SQL queries, and database triggers | completed |
 | Task 3 | RAID 4 structure, parity calculation, and recovery | completed |
-| Task 4 | To be updated | Not Started |
-| Task 5 | To be updated | Not Started |
-| Task 6 | To be updated | Not Started |
+| Task 4 | Database Normalization. | In Progress |
+| Task 5 | Hashing and Indexing. | In Progress |
+| Task 6 | User Authentication and Database Connectivity. | Not Started |
 
 **Progress Legend:**
 - Not Started – Work has not begun.
@@ -122,8 +122,12 @@ The project is divided into six major tasks. The timeline below records the curr
 | 8 November 2026 | Task 2 integration all sql quiries |
 | 10 November 2026 | Task 3 RAID 4 implementation and verification. |
 | 12 November 2026 | Task 2 & 3 submitted in Google Doc Via Google Classroom |
-| To be updated | Completion of Tasks 4–6. |
-| To be updated | Final database integration, testing, and submission. |
+| 22 November 2026 | Task 4 Database Normalization. |
+| -- November 2026 | Task 5 Hashing and Indexing. |
+| 26 November 2026 | Task 4 & 5 to be submitted in Google Doc Via Google Classroom |
+| -- November 2026 | Task 6 User Authentication and Database Connectivity. |
+| -- November 2026 | Final Report submission |
+| -- December 2026 | Viva on Report and Overall Project |
 
 *Dates represent recorded milestones, not necessarily official course deadlines.*
 
@@ -139,23 +143,13 @@ The project follows a collaborative development workflow:
 6. Test the integrated database, including its queries, triggers, and relationships.
 7. Maintain project files and documentation using Git and GitHub.
 
-## 10. Repository Organization
 
-The repository is organized into the following directories:
-
-- `database/schema/` – SQL table definitions.
-- `database/queries/` – SQL queries.
-- `database/triggers/` – SQL triggers.
-- `database/backups/` – Database export files.
-- `documentation/` – Project documentation and technical explanations.
-- `screenshots/` – Evidence of implementation and testing.
-
-## 11. Expected Outcome
+## 10. Expected Outcome
 
 The expected outcome is a functional relational database representing the core operations of a university library.
 
 Through this project, the group aims to demonstrate practical understanding of relational database design, SQL implementation, integrity constraints, triggers, collaborative development, and RAID 4 data recovery concepts.
 
-## 12. Conclusion
+## 11. Conclusion
 
 The University Library Management System provides a practical application of database management principles in an academic environment. By combining relational modelling, SQL operations, automated database rules, and storage-recovery concepts, the project demonstrates how structured database systems can support organized and reliable information management.
