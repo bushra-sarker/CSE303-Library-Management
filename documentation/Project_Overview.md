@@ -1,12 +1,13 @@
 # Project Overview
 ## University Library Management System
 
-**Course:** CSE303L – Database Management Systems  
+**Course:** CSE303 – Database Management Systems  
 **Institution:** Independent University, Bangladesh (IUB)  
 **Section:** 5  
 **Group:** 4  
 **Project Status:** In Progress  
-**Last Updated:** 12 November 2026
+**Semester:** Summer 2026  
+**Last Updated:** 22 November 2026
 
 ---
 
@@ -16,19 +17,22 @@ The University Library Management System is a database management project develo
 
 The project focuses on designing and implementing a relational database that supports the management of university library operations. It provides a structured way to organize information about library members, books, authors, publishers, borrowing activities, reservations, and fines.
 
-The system uses MySQL to store and manage data while applying fundamental database concepts, including relational modelling, primary and foreign keys, SQL queries, integrity constraints, and database triggers.
+The system uses MySQL to store and manage data while applying fundamental database concepts, including relational modelling, primary and foreign keys, SQL queries, integrity constraints, database triggers, normalization, indexing, and database recovery mechanisms.
 
 ## 2. Project Objectives
 
 The main objectives of this project are to:
 
 - Design a structured relational database for university library operations.
-- Identify entities, attributes, and relationships required by the system.
+- Identify entities, attributes, domains, candidate keys, and primary keys.
+- Develop an Entity-Relationship (ER) diagram representing database relationships.
 - Establish primary keys and foreign keys to maintain data integrity.
 - Implement SQL queries to retrieve and manage library information.
 - Use database triggers to automate selected operations and enforce business rules.
 - Demonstrate RAID 4 architecture and its parity-based data recovery mechanism.
-- Apply database management concepts through practical implementation.
+- Apply database normalization techniques up to Third Normal Form (3NF).
+- Explore B-Tree and B+ Tree indexing techniques.
+- Develop a library management web application with user authentication and database connectivity.
 
 ## 3. Project Scope
 
@@ -36,44 +40,120 @@ The database is designed to represent the core operations of a university librar
 
 Its primary components include:
 
-- **Member Management:** Maintaining information about registered library members.
-- **Book Management:** Organizing information about library books.
+- **Member Management:** Maintaining information about registered library members, including students and faculty members.
+- **Book Management:** Organizing information about library books, including ISBN, publication year, category, edition, and availability status.
 - **Author Management:** Storing information about book authors.
 - **Publisher Management:** Maintaining publisher information.
-- **Borrowing Management:** Recording book issuance, due dates, and returns.
-- **Reservation Management:** Managing book reservation records.
-- **Fine Management:** Recording overdue fines and payment information.
+- **Borrowing Management:** Recording book issuance, due dates, return dates, and borrowing transactions.
+- **Reservation Management:** Managing book reservations, expiry dates, and reservation statuses.
+- **Fine Management:** Recording overdue fines, payment dates, and payment statuses.
 
 ## 4. Key Database Components
 
+The database consists of seven main entities.
+
 | Entity | Purpose |
 |---|---|
-| Member | Stores library member information. |
-| Book | Stores information about library books. |
-| Author | Maintains author records. |
-| Publisher | Stores publisher information. |
-| Borrowing | Records book borrowing transactions. |
-| Reservation | Maintains book reservation records. |
-| Fine | Stores fine and payment information. |
+| Member | Stores library member information, membership type, registration date, and status. |
+| Book | Stores book details, including title, ISBN, publication year, category, edition, and availability. |
+| Author | Maintains author records, including name, nationality, date of birth, and biography. |
+| Publisher | Stores publisher information, including name, address, contact number, and website. |
+| Borrowing | Records borrowing transactions, issue dates, due dates, and return dates. |
+| Reservation | Maintains reservation records, including reservation date, expiry date, and status. |
+| Fine | Stores fine amounts, payment dates, payment statuses, and overdue information. |
 
-The final database structure may include additional supporting tables if required by the integrated design.
+The database establishes relationships between these entities using primary keys and foreign keys. Additional supporting tables, such as Reservation_Log, are included where required by the implementation.
 
 ## 5. Implementation Features
 
 ### Relational Database Design
-Tables are connected using primary keys and foreign keys to establish relationships and maintain referential integrity.
+
+The project includes entity identification, attribute domains, candidate keys, primary keys, and a detailed ER diagram.
+
+The relational database is designed using appropriate relationships, cardinalities, participation constraints, and integrity constraints.
 
 ### SQL Queries
-SQL queries are implemented to retrieve, filter, join, group, and summarize information across multiple tables.
+
+Ten SQL queries are implemented to retrieve and analyze library information.
+
+These include:
+
+- Displaying member and book information.
+- Finding members whose names contain "Md.".
+- Retrieving borrowing records with member and book details.
+- Finding books published after the average publication year.
+- Calculating the total number of books published by each publisher.
+- Identifying publishers with an average publication year greater than 2018.
+- Retrieving reservation information.
+- Identifying books that have not yet been returned.
+- Calculating total fine amounts paid by members.
 
 ### Database Triggers
-Triggers automate selected database operations and enforce specific business rules, including checking book availability before inserting a borrowing record.
 
-### Data Management
-Sample records are used to test the database structure, queries, constraints, and triggers.
+Four database triggers automate selected operations and enforce business rules:
+
+- **Book Availability:** Checking book availability before inserting a borrowing record.
+- **Fine Calculation:** Recalculating fine amounts using overdue days and the daily fine rate.
+- **Fine Updates:** Automatically updating fine amounts when overdue days or daily fine rates change.
+- **Reservation Deletion Log:** Recording deleted reservation information along with the deletion date and time.
+
+### Sample Data Management
+
+Sample records are inserted into the database to test table structures, relationships, SQL queries, and trigger operations.
 
 ### RAID 4 Demonstration
-The project includes a RAID 4 storage architecture demonstration involving data blocks, a dedicated parity disk, XOR-based parity calculation, and recovery from a single-disk failure.
+
+The project includes a RAID Level 4 storage architecture demonstration involving:
+
+- Six data disks (D1–D6) and one dedicated parity disk (P).
+- Block-level striping using 4-bit data blocks.
+- XOR-based parity calculation.
+- Recovery of a failed Borrowing Data block (D5).
+- Verification of the recovered data against its original value.
+- Explanation of RAID 4 single-disk fault tolerance.
+
+The calculated parity block is **0101**, and the recovered D5 value is **0011**.
+
+### Database Normalization
+
+The project applies normalization techniques to an unnormalized sample table from the University Library Database System.
+
+The process involves:
+
+- First Normal Form (1NF).
+- Second Normal Form (2NF).
+- Third Normal Form (3NF).
+
+The resulting tables are presented at each normalization stage.
+
+### Hashing and Indexing
+
+The project explores indexing using B-Tree and B+ Tree structures.
+
+The implementation uses the Book table with Book_ID as the index key and a specified insertion sequence of 13 book records.
+
+The task includes:
+
+- Constructing a B-Tree with a maximum of three keys per node.
+- Constructing a B+ Tree while maintaining balanced nodes.
+- Demonstrating a B-Tree search for Book_ID = 112.
+- Demonstrating a B+ Tree search for Book_ID = 105.
+
+### User Authentication and Database Connectivity
+
+The project includes the development of a simple University Library Management Web Application.
+
+The application requirements include:
+
+- User registration using username, email, and password.
+- Secure user login.
+- A Book Management Page accessible after successful login.
+- CRUD operations for book records:
+  - Create: Add new book records.
+  - Read: View existing book records.
+  - Update: Edit book information.
+  - Delete: Remove book records.
+- Database connectivity to permanently store user accounts and book information.
 
 ## 6. Technologies and Tools
 
@@ -88,9 +168,9 @@ The project includes a RAID 4 storage architecture demonstration involving data 
 
 | Group Member | Assigned Responsibilities |
 |---|---|
-| Bushra Sarker | Member, Borrowing, and Fine entities; assigned SQL queries; book availability trigger; RAID 4 structure and parity calculation. |
-| Tahmid | Book and Author entities; assigned SQL queries; fine calculation and recalculation triggers; RAID 4 recovery calculation and verification. |
-| Homaira | Publisher and Reservation entities; assigned SQL queries; reservation deletion log trigger; RAID 4 single-disk failure recovery explanation. |
+| **Bushra Sarker** | **Task 1:** Member, Borrowing, and Fine entities; assigned SQL queries; book availability trigger; RAID 4 structure and parity calculation. **Task 4:** Unnormalized Form (UNF) and First Normal Form (1NF). **Task 5:** B-Tree construction. |
+| **Tahmid Alam** | **Task 1:** Book and Author entities; assigned SQL queries; fine calculation and recalculation triggers; RAID 4 recovery calculation and verification. **Task 4:** Second Normal Form (2NF). **Task 5:** B-Tree search for Book_ID 112 and B+ Tree search for Book_ID 105. |
+| **Homaira Taher** | **Task 1:** Publisher and Reservation entities; assigned SQL queries; reservation deletion log trigger; RAID 4 single-disk failure recovery explanation. **Task 4:** Third Normal Form (3NF). **Task 5:** B+ Tree construction, including internal and leaf nodes. |
 
 ## 8. Project Timeline and Progress
 
@@ -98,12 +178,12 @@ The project is divided into six major tasks. The timeline below records the curr
 
 | Task | Description | Current Status |
 |---|---|---|
-| Task 1 | Entity identification and database design | completed |
-| Task 2 | Table creation, SQL queries, and database triggers | completed |
-| Task 3 | RAID 4 structure, parity calculation, and recovery | completed |
-| Task 4 | Database Normalization. | In Progress |
-| Task 5 | Hashing and Indexing. | In Progress |
-| Task 6 | User Authentication and Database Connectivity. | Not Started |
+| Task 1 | Entity identification and database design | Completed |
+| Task 2 | Table creation, SQL queries, and database triggers | Completed |
+| Task 3 | RAID 4 structure, parity calculation, and recovery | Completed |
+| Task 4 | Database Normalization (1NF, 2NF, 3NF) | In Progress |
+| Task 5 | Hashing and Indexing (B-Tree and B+ Tree) | In Progress |
+| Task 6 | User Authentication and Database Connectivity | Not Started |
 
 **Progress Legend:**
 - Not Started – Work has not begun.
@@ -115,41 +195,54 @@ The project is divided into six major tasks. The timeline below records the curr
 
 | Date | Milestone |
 |---|---|
-| 10 October 2026 | First Meeting to divide work among the members |
-| 16 October 2026 | Task 1 submitted in Google Doc Via Google Classroom |
+| 10 October 2026 | First meeting to divide work among group members. |
+| 16 October 2026 | Task 1 submitted through Google Classroom. |
 | 6 November 2026 | GitHub repository and SQL file organization established. |
-| 7 November 2026 | Initial project overview and progress-tracking structure documented. + Task 2 implementation my part |
-| 8 November 2026 | Task 2 integration all sql quiries |
+| 7 November 2026 | Initial project overview and progress-tracking structure documented; Task 2 implementation (assigned work). |
+| 8 November 2026 | Task 2 SQL query integration. |
 | 10 November 2026 | Task 3 RAID 4 implementation and verification. |
-| 12 November 2026 | Task 2 & 3 submitted in Google Doc Via Google Classroom |
-| 22 November 2026 | Task 4 Database Normalization. |
+| 12 November 2026 | Tasks 2 and 3 submitted through Google Classroom. |
+| 22 November 2026 | Task 4 Database Normalization work begins. |
 | -- November 2026 | Task 5 Hashing and Indexing. |
-| 26 November 2026 | Task 4 & 5 to be submitted in Google Doc Via Google Classroom |
+| 26 November 2026 | Planned submission of Tasks 4 and 5 through Google Classroom. |
 | -- November 2026 | Task 6 User Authentication and Database Connectivity. |
-| -- November 2026 | Final Report submission |
-| -- December 2026 | Viva on Report and Overall Project |
+| -- November 2026 | Final Report submission. |
+| -- December 2026 | Viva on the report and overall project. |
 
-*Dates represent recorded milestones, not necessarily official course deadlines.*
+*Dates represent recorded milestones and planned activities, not necessarily official course deadlines.*
 
 ## 9. Development and Collaboration Workflow
 
 The project follows a collaborative development workflow:
 
-1. Divide database entities, queries, and triggers among group members.
-2. Agree on table structures, attributes, data types, primary keys, and foreign keys.
-3. Develop and test assigned SQL scripts independently using local XAMPP and phpMyAdmin installations.
-4. Save SQL scripts and share them through the group's repository.
+1. Divide database entities, queries, triggers, and assigned tasks among group members.
+2. Identify database entities, attributes, domains, data types, candidate keys, and primary keys.
+3. Develop the ER diagram and agree on the relational database structure.
+4. Create and test assigned SQL scripts using MySQL, XAMPP, and phpMyAdmin.
 5. Integrate individual database components into a unified database.
 6. Test the integrated database, including its queries, triggers, and relationships.
-7. Maintain project files and documentation using Git and GitHub.
-
+7. Complete normalization, indexing, and database recovery demonstrations.
+8. Develop and integrate the web application requirements.
+9. Maintain project files and documentation using Git and GitHub.
+10. Update project progress and verify deliverables before submission.
 
 ## 10. Expected Outcome
 
-The expected outcome is a functional relational database representing the core operations of a university library.
+The expected outcome is a functional relational database and a simple web application representing the core operations of a university library.
 
-Through this project, the group aims to demonstrate practical understanding of relational database design, SQL implementation, integrity constraints, triggers, collaborative development, and RAID 4 data recovery concepts.
+Through this project, the group aims to demonstrate practical understanding of:
+
+- Relational database design and ER modelling.
+- SQL implementation and database triggers.
+- Primary keys, foreign keys, and integrity constraints.
+- RAID 4 parity calculation and data recovery.
+- Database normalization up to 3NF.
+- B-Tree and B+ Tree indexing.
+- User authentication and CRUD operations.
+- Database connectivity and collaborative development.
 
 ## 11. Conclusion
 
-The University Library Management System provides a practical application of database management principles in an academic environment. By combining relational modelling, SQL operations, automated database rules, and storage-recovery concepts, the project demonstrates how structured database systems can support organized and reliable information management.
+The University Library Management System provides a practical application of database management principles in an academic environment.
+
+By combining relational modelling, SQL operations, automated database rules, RAID 4 data recovery, normalization, indexing, and web application development, the project demonstrates how structured database systems can support organized and reliable library information management.
