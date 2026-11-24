@@ -181,8 +181,8 @@ The project is divided into six major tasks. The timeline below records the curr
 | Task 1 | Entity identification and database design | Completed |
 | Task 2 | Table creation, SQL queries, and database triggers | Completed |
 | Task 3 | RAID 4 structure, parity calculation, and recovery | Completed |
-| Task 4 | Database Normalization (1NF, 2NF, 3NF) | In Progress |
-| Task 5 | Hashing and Indexing (B-Tree and B+ Tree) | In Progress |
+| Task 4 | Database Normalization (1NF, 2NF, 3NF) | Completed |
+| Task 5 | Hashing and Indexing (B-Tree and B+ Tree) | Completed |
 | Task 6 | User Authentication and Database Connectivity | Not Started |
 
 **Progress Legend:**
@@ -203,7 +203,7 @@ The project is divided into six major tasks. The timeline below records the curr
 | 10 November 2026 | Task 3 RAID 4 implementation and verification. |
 | 12 November 2026 | Tasks 2 and 3 submitted through Google Classroom. |
 | 22 November 2026 | Task 4 Database Normalization work begins. |
-| -- November 2026 | Task 5 Hashing and Indexing. |
+| 24 November 2026 | Task 5 Hashing and Indexing. |
 | 26 November 2026 | Planned submission of Tasks 4 and 5 through Google Classroom. |
 | -- November 2026 | Task 6 User Authentication and Database Connectivity. |
 | -- November 2026 | Final Report submission. |
