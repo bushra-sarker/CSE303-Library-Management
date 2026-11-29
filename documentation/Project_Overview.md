@@ -7,7 +7,7 @@
 **Group:** 4  
 **Project Status:** In Progress  
 **Semester:** Summer 2026  
-**Last Updated:** 22 November 2026
+**Last Updated:** 29 November 2026
 
 ---
 
@@ -207,7 +207,7 @@ The project is divided into six major tasks. The timeline below records the curr
 | 26 November 2026 | Planned submission of Tasks 4 and 5 through Google Classroom. |
 | -- November 2026 | Task 6 User Authentication and Database Connectivity. |
 | -- November 2026 | Final Report submission. |
-| -- December 2026 | Viva on the report and overall project. |
+| 03 December 2026 | Viva on the report and overall project. |
 
 *Dates represent recorded milestones and planned activities, not necessarily official course deadlines.*
 
