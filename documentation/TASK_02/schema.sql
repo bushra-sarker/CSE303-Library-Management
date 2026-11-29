@@ -15,6 +15,8 @@ CREATE TABLE Member (
     Membership_Type   ENUM('Faculty','Student') NOT NULL,
     Registration_Date DATE NOT NULL,
     Status            ENUM('Active','Inactive','Suspended') NOT NULL DEFAULT 'Active'
+    
+    CHECK (CHAR_LENGTH(TRIM(Full_Name)) > 0)
 );
 
 -- ==========================================
@@ -27,9 +29,13 @@ CREATE TABLE Borrowing (
     Return_Date  DATE NULL,
     Member_ID    INT NOT NULL,
     Book_ID      INT NOT NULL,
+
     FOREIGN KEY (Member_ID) REFERENCES Member(Member_ID),
-    FOREIGN KEY (Book_ID)   REFERENCES Book(Book_ID)
+    FOREIGN KEY (Book_ID)   REFERENCES Book(Book_ID),
+    CHECK (Due_Date >= Issue_Date),
+    CHECK (Return_Date IS NULL OR Return_Date >= Issue_Date)
 );
+
 
 -- ==========================================
 -- 3. FINE TABLE (WEAK ENTITY)
@@ -42,8 +48,18 @@ CREATE TABLE Fine (
     Payment_Status  ENUM('Paid','Unpaid') NOT NULL DEFAULT 'Unpaid',
     Overdue_Days    INT NOT NULL DEFAULT 0,
     Daily_Fine_Rate DECIMAL(6,2) NOT NULL DEFAULT 0.00,
+
     FOREIGN KEY (Borrowing_ID) REFERENCES Borrowing(Borrowing_ID)
+    CHECK (Fine_Amount >= 0),
+    CHECK (Overdue_Days >= 0),
+    CHECK (Daily_Fine_Rate >= 0),
+    CHECK (
+        (Payment_Status = 'Paid' AND Payment_Date IS NOT NULL) 
+        OR 
+        (Payment_Status = 'Unpaid' AND Payment_Date IS NULL) )
+    
 );
+
 
 -- ==========================================
 -- SAMPLE DATA INSERTION
