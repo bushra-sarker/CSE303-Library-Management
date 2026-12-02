@@ -10,7 +10,7 @@
 | Section | 5 |
 | Group | 4 |
 | Semester | Summer 2026 |
-| Project Status | In Progress |
+| Project Status | Almost Done |
 
 ## Project Overview
 
