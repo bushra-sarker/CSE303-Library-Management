@@ -1,13 +1,13 @@
 # Project Overview
 ## University Library Management System
 
-**Course:** CSE303 – Database Management Systems  
+**Course:** CSE303 L – Database Management Systems  
 **Institution:** Independent University, Bangladesh (IUB)  
 **Section:** 5  
 **Group:** 4  
-**Project Status:** In Progress  
+**Project Status:** Almost Done  
 **Semester:** Summer 2026  
-**Last Updated:** 29 November 2026
+**Last Updated:** 2 December 2026
 
 ---
 
@@ -18,6 +18,8 @@ The University Library Management System is a database management project develo
 The project focuses on designing and implementing a relational database that supports the management of university library operations. It provides a structured way to organize information about library members, books, authors, publishers, borrowing activities, reservations, and fines.
 
 The system uses MySQL to store and manage data while applying fundamental database concepts, including relational modelling, primary and foreign keys, SQL queries, integrity constraints, database triggers, normalization, indexing, and database recovery mechanisms.
+
+In addition to the database implementation, the project includes a PHP-based web application developed independently by one group member for user authentication and book record management.
 
 ## 2. Project Objectives
 
@@ -47,6 +49,8 @@ Its primary components include:
 - **Borrowing Management:** Recording book issuance, due dates, return dates, and borrowing transactions.
 - **Reservation Management:** Managing book reservations, expiry dates, and reservation statuses.
 - **Fine Management:** Recording overdue fines, payment dates, and payment statuses.
+
+The project also includes a separate web application component that demonstrates user authentication and CRUD operations for library book records.
 
 ## 4. Key Database Components
 
@@ -141,26 +145,34 @@ The task includes:
 
 ### User Authentication and Database Connectivity
 
-The project includes the development of a simple University Library Management Web Application.
+A PHP and MySQL-based University Library Management Web Application was independently developed by **Bushra Sarker** as Task 6.
 
-The application requirements include:
+The application includes:
 
-- User registration using username, email, and password.
-- Secure user login.
-- A Book Management Page accessible after successful login.
-- CRUD operations for book records:
-  - Create: Add new book records.
-  - Read: View existing book records.
-  - Update: Edit book information.
-  - Delete: Remove book records.
-- Database connectivity to permanently store user accounts and book information.
+- **User Registration:** Creating accounts using a username, email, and password.
+- **User Login:** Secure authentication using either username or email and password.
+- **Session Management:** Restricting access to the book management interface to authenticated users.
+- **Book Management:** Providing a dedicated interface for managing book records.
+- **CRUD Operations:**
+  - **Create:** Adding new book records.
+  - **Read:** Displaying existing book records, including publisher information.
+  - **Update:** Editing existing book information.
+  - **Delete:** Removing book records from the database.
+- **Database Connectivity:** Connecting the PHP application to the MySQL `University_Library` database to store user accounts and book information persistently.
+
+The application uses MySQLi Object-Oriented connectivity and prepared statements for database operations. Passwords are hashed using PHP's password hashing functionality.
+
+Unlike the earlier database tasks, Task 6 was implemented independently by Bushra Sarker rather than divided among the group members.
 
 ## 6. Technologies and Tools
 
 - **MySQL:** Relational database management system.
-- **XAMPP:** Local development environment for running MySQL.
+- **PHP:** Backend development for the web application.
+- **HTML and CSS:** Web application structure and styling.
+- **MySQLi (Object-Oriented):** PHP–MySQL database connectivity.
+- **XAMPP:** Local development environment, including Apache and MySQL.
 - **phpMyAdmin:** Graphical interface for database administration.
-- **Visual Studio Code:** SQL script development and documentation.
+- **Visual Studio Code:** SQL script development, PHP development, and documentation.
 - **Git:** Version control.
 - **GitHub:** Collaborative source-code and documentation management.
 
@@ -168,9 +180,11 @@ The application requirements include:
 
 | Group Member | Assigned Responsibilities |
 |---|---|
-| **Bushra Sarker** | **Task 1:** Member, Borrowing, and Fine entities; assigned SQL queries; book availability trigger; RAID 4 structure and parity calculation. **Task 4:** Unnormalized Form (UNF) and First Normal Form (1NF). **Task 5:** B-Tree construction. |
+| **Bushra Sarker** | **Task 1:** Member, Borrowing, and Fine entities; assigned SQL queries; book availability trigger; RAID 4 structure and parity calculation. **Task 4:** Unnormalized Form (UNF) and First Normal Form (1NF). **Task 5:** B-Tree construction. **Task 6:** Independently developed the PHP-based web application, including user registration, login, session management, database connectivity, and book CRUD operations. |
 | **Tahmid Alam** | **Task 1:** Book and Author entities; assigned SQL queries; fine calculation and recalculation triggers; RAID 4 recovery calculation and verification. **Task 4:** Second Normal Form (2NF). **Task 5:** B-Tree search for Book_ID 112 and B+ Tree search for Book_ID 105. |
 | **Homaira Taher** | **Task 1:** Publisher and Reservation entities; assigned SQL queries; reservation deletion log trigger; RAID 4 single-disk failure recovery explanation. **Task 4:** Third Normal Form (3NF). **Task 5:** B+ Tree construction, including internal and leaf nodes. |
+
+**Individual Contribution Note:** Task 6 was undertaken and developed independently by Bushra Sarker. The implementation covered the complete web application workflow, from user authentication to book record management.
 
 ## 8. Project Timeline and Progress
 
@@ -183,7 +197,7 @@ The project is divided into six major tasks. The timeline below records the curr
 | Task 3 | RAID 4 structure, parity calculation, and recovery | Completed |
 | Task 4 | Database Normalization (1NF, 2NF, 3NF) | Completed |
 | Task 5 | Hashing and Indexing (B-Tree and B+ Tree) | Completed |
-| Task 6 | User Authentication and Database Connectivity | Not Started |
+| Task 6 | User Authentication and Database Connectivity | Implemented Independently; Final Verification and Evidence Pending |
 
 **Progress Legend:**
 - Not Started – Work has not begun.
@@ -205,9 +219,11 @@ The project is divided into six major tasks. The timeline below records the curr
 | 22 November 2026 | Task 4 Database Normalization work begins. |
 | 24 November 2026 | Task 5 Hashing and Indexing. |
 | 26 November 2026 | Planned submission of Tasks 4 and 5 through Google Classroom. |
-| -- November 2026 | Task 6 User Authentication and Database Connectivity. |
-| -- November 2026 | Final Report submission. |
-| 03 December 2026 | Viva on the report and overall project. |
+| 1–2 December 2026 | Task 6 web application development, including user authentication, database connectivity, and book CRUD functionality. |
+| 2 December 2026 | Task 6 implementation independently completed; final testing and evidence preparation underway. |
+| 2 December 2026 | Project overview and documentation updated. |
+| 3 December 2026 | Project report Submitted |
+| 3 December 2026 | Viva on the report and overall project. |
 
 *Dates represent recorded milestones and planned activities, not necessarily official course deadlines.*
 
@@ -222,7 +238,7 @@ The project follows a collaborative development workflow:
 5. Integrate individual database components into a unified database.
 6. Test the integrated database, including its queries, triggers, and relationships.
 7. Complete normalization, indexing, and database recovery demonstrations.
-8. Develop and integrate the web application requirements.
+8. Independently develop the Task 6 web application, including authentication and CRUD functionality.
 9. Maintain project files and documentation using Git and GitHub.
 10. Update project progress and verify deliverables before submission.
 
@@ -246,3 +262,5 @@ Through this project, the group aims to demonstrate practical understanding of:
 The University Library Management System provides a practical application of database management principles in an academic environment.
 
 By combining relational modelling, SQL operations, automated database rules, RAID 4 data recovery, normalization, indexing, and web application development, the project demonstrates how structured database systems can support organized and reliable library information management.
+
+The completion of Task 6 further extends the project beyond database design and SQL implementation by demonstrating how a relational database can be integrated into a functional web application. Its independent development by Bushra Sarker represents an additional individual contribution to the group's overall project.
