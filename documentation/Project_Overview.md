@@ -5,9 +5,9 @@
 **Institution:** Independent University, Bangladesh (IUB)  
 **Section:** 5  
 **Group:** 4  
-**Project Status:** Almost Done  
+**Project Status:** Completed  
 **Semester:** Summer 2026  
-**Last Updated:** 2 December 2026
+**Last Updated:** 4 December 2026
 
 ---
 
@@ -19,11 +19,13 @@ The project focuses on designing and implementing a relational database that sup
 
 The system uses MySQL to store and manage data while applying fundamental database concepts, including relational modelling, primary and foreign keys, SQL queries, integrity constraints, database triggers, normalization, indexing, and database recovery mechanisms.
 
-In addition to the database implementation, the project includes a PHP-based web application developed independently by one group member for user authentication and book record management.
+In addition to the database implementation, the project includes a PHP-based web application independently developed by one group member for user authentication and book record management.
+
+The project was completed through six major tasks, covering database design, SQL implementation, RAID 4 architecture, normalization, indexing, and web application development. The final project report was submitted, and the project viva was completed on 3 December 2026.
 
 ## 2. Project Objectives
 
-The main objectives of this project are to:
+The main objectives of this project were to:
 
 - Design a structured relational database for university library operations.
 - Identify entities, attributes, domains, candidate keys, and primary keys.
@@ -38,7 +40,7 @@ The main objectives of this project are to:
 
 ## 3. Project Scope
 
-The database is designed to represent the core operations of a university library.
+The database was designed to represent the core operations of a university library.
 
 Its primary components include:
 
@@ -50,7 +52,7 @@ Its primary components include:
 - **Reservation Management:** Managing book reservations, expiry dates, and reservation statuses.
 - **Fine Management:** Recording overdue fines, payment dates, and payment statuses.
 
-The project also includes a separate web application component that demonstrates user authentication and CRUD operations for library book records.
+The project also includes a separate web application component demonstrating user authentication and CRUD operations for library book records.
 
 ## 4. Key Database Components
 
@@ -74,11 +76,11 @@ The database establishes relationships between these entities using primary keys
 
 The project includes entity identification, attribute domains, candidate keys, primary keys, and a detailed ER diagram.
 
-The relational database is designed using appropriate relationships, cardinalities, participation constraints, and integrity constraints.
+The relational database was designed using appropriate relationships, cardinalities, participation constraints, and integrity constraints.
 
 ### SQL Queries
 
-Ten SQL queries are implemented to retrieve and analyze library information.
+Ten SQL queries were implemented to retrieve and analyze library information.
 
 These include:
 
@@ -94,7 +96,7 @@ These include:
 
 ### Database Triggers
 
-Four database triggers automate selected operations and enforce business rules:
+Four database triggers were implemented to automate selected operations and enforce business rules:
 
 - **Book Availability:** Checking book availability before inserting a borrowing record.
 - **Fine Calculation:** Recalculating fine amounts using overdue days and the daily fine rate.
@@ -103,7 +105,7 @@ Four database triggers automate selected operations and enforce business rules:
 
 ### Sample Data Management
 
-Sample records are inserted into the database to test table structures, relationships, SQL queries, and trigger operations.
+Sample records were inserted into the database to test table structures, relationships, SQL queries, and trigger operations.
 
 ### RAID 4 Demonstration
 
@@ -147,7 +149,7 @@ The task includes:
 
 A PHP and MySQL-based University Library Management Web Application was independently developed by **Bushra Sarker** as Task 6.
 
-The application includes:
+The completed application includes:
 
 - **User Registration:** Creating accounts using a username, email, and password.
 - **User Login:** Secure authentication using either username or email and password.
@@ -175,6 +177,7 @@ Unlike the earlier database tasks, Task 6 was implemented independently by Bushr
 - **Visual Studio Code:** SQL script development, PHP development, and documentation.
 - **Git:** Version control.
 - **GitHub:** Collaborative source-code and documentation management.
+- **draw.io:** Entity-Relationship diagram development.
 
 ## 7. Group Members and Responsibilities
 
@@ -186,24 +189,20 @@ Unlike the earlier database tasks, Task 6 was implemented independently by Bushr
 
 **Individual Contribution Note:** Task 6 was undertaken and developed independently by Bushra Sarker. The implementation covered the complete web application workflow, from user authentication to book record management.
 
-## 8. Project Timeline and Progress
+## 8. Project Timeline and Final Progress
 
-The project is divided into six major tasks. The timeline below records the current progress and will be updated as development continues.
+The project was divided into six major tasks, all of which were completed and submitted as part of the course project.
 
-| Task | Description | Current Status |
+| Task | Description | Final Status |
 |---|---|---|
 | Task 1 | Entity identification and database design | Completed |
 | Task 2 | Table creation, SQL queries, and database triggers | Completed |
 | Task 3 | RAID 4 structure, parity calculation, and recovery | Completed |
 | Task 4 | Database Normalization (1NF, 2NF, 3NF) | Completed |
 | Task 5 | Hashing and Indexing (B-Tree and B+ Tree) | Completed |
-| Task 6 | User Authentication and Database Connectivity | Implemented Independently; Final Verification and Evidence Pending |
+| Task 6 | User Authentication and Database Connectivity | Completed – Independently Implemented |
 
-**Progress Legend:**
-- Not Started – Work has not begun.
-- In Progress – Work is currently underway.
-- Completed – Work has been implemented and verified.
-- Under Review – Work has been submitted for checking or revision.
+<text-placeholder />
 
 ### Important Project Milestones
 
@@ -220,33 +219,33 @@ The project is divided into six major tasks. The timeline below records the curr
 | 24 November 2026 | Task 5 Hashing and Indexing. |
 | 26 November 2026 | Planned submission of Tasks 4 and 5 through Google Classroom. |
 | 1–2 December 2026 | Task 6 web application development, including user authentication, database connectivity, and book CRUD functionality. |
-| 2 December 2026 | Task 6 implementation independently completed; final testing and evidence preparation underway. |
+| 2 December 2026 | Task 6 implementation independently completed; final testing and evidence preparation. |
 | 2 December 2026 | Project overview and documentation updated. |
-| 3 December 2026 | Project report Submitted |
-| 3 December 2026 | Viva on the report and overall project. |
+| 3 December 2026 | Final project report submitted. |
+| 3 December 2026 | Project viva completed. |
 
 *Dates represent recorded milestones and planned activities, not necessarily official course deadlines.*
 
 ## 9. Development and Collaboration Workflow
 
-The project follows a collaborative development workflow:
+The project followed a collaborative development workflow:
 
 1. Divide database entities, queries, triggers, and assigned tasks among group members.
 2. Identify database entities, attributes, domains, data types, candidate keys, and primary keys.
-3. Develop the ER diagram and agree on the relational database structure.
+3. Develop the ER diagram and establish the relational database structure.
 4. Create and test assigned SQL scripts using MySQL, XAMPP, and phpMyAdmin.
 5. Integrate individual database components into a unified database.
 6. Test the integrated database, including its queries, triggers, and relationships.
 7. Complete normalization, indexing, and database recovery demonstrations.
 8. Independently develop the Task 6 web application, including authentication and CRUD functionality.
 9. Maintain project files and documentation using Git and GitHub.
-10. Update project progress and verify deliverables before submission.
+10. Finalize project documentation, verify deliverables, submit the final report, and complete the project viva.
 
-## 10. Expected Outcome
+## 10. Final Project Outcome
 
-The expected outcome is a functional relational database and a simple web application representing the core operations of a university library.
+The University Library Management System was successfully completed, demonstrating the practical application of database management principles through a combination of relational database design, SQL implementation, database automation, storage recovery concepts, normalization, indexing, and web application development.
 
-Through this project, the group aims to demonstrate practical understanding of:
+The completed project demonstrates practical understanding of:
 
 - Relational database design and ER modelling.
 - SQL implementation and database triggers.
@@ -257,10 +256,16 @@ Through this project, the group aims to demonstrate practical understanding of:
 - User authentication and CRUD operations.
 - Database connectivity and collaborative development.
 
+The project also provided an opportunity to apply theoretical DBMS concepts to practical implementation while working collaboratively on a semester-long academic project.
+
 ## 11. Conclusion
 
-The University Library Management System provides a practical application of database management principles in an academic environment.
+The University Library Management System provided a comprehensive practical application of the database management principles covered in CSE303 L.
 
-By combining relational modelling, SQL operations, automated database rules, RAID 4 data recovery, normalization, indexing, and web application development, the project demonstrates how structured database systems can support organized and reliable library information management.
+Across six tasks, the project progressed from relational database design and SQL implementation to database triggers, RAID 4 recovery, normalization, indexing, and web application development.
 
-The completion of Task 6 further extends the project beyond database design and SQL implementation by demonstrating how a relational database can be integrated into a functional web application. Its independent development by Bushra Sarker represents an additional individual contribution to the group's overall project.
+The completion of Task 6 extended the project beyond database design and SQL implementation by demonstrating how a relational database can be integrated into a functional PHP-based web application. Its independent development by Bushra Sarker represented an additional individual contribution to the group's overall project.
+
+The final report was submitted, and the project viva was completed on 3 December 2026, marking the successful completion of the semester-long project.
+
+**Project Status: Completed. Alhamdulillah.**
